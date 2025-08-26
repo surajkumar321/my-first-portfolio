@@ -1056,3 +1056,49 @@ a:hover{color:var(--accent-color)}
     justify-content: center;
   }
 }
+
+/* ==== FIX HORIZONTAL OVERFLOW (paste at very end) ==== */
+
+/* 1) Global guard */
+html, body { overflow-x: hidden; }
+img, video { display: block; max-width: 100%; height: auto; }
+p, h1, h2, h3 { overflow-wrap: anywhere; word-break: break-word; }
+
+/* 2) Education timeline: dots clip & offset adjust */
+#education { overflow: hidden; } /* glow/dot bleed ko clip karo */
+
+.timelineItem::before {
+  /* mobile par left dot bahar na nikle */
+  left: clamp(-1rem, -3vw, -0.8rem); /* was -2.3rem */
+}
+
+@media (min-width: 900px) {
+  .timelineItem::before {
+    /* desktop par center line ke across right side dot safe */
+    right: clamp(-1rem, -3vw, -0.8rem); /* was -2.4rem */
+    left: auto;
+  }
+  .timelineItem:nth-child(even)::before {
+    left: clamp(-1rem, -3vw, -0.8rem);
+    right: auto;
+  }
+}
+
+/* 3) Mobile nav drawer: off-canvas bleed stop */
+@media (max-width: 768px) {
+  .nav-links {
+    right: -100%;
+    contain: paint; /* prevents layout/paint overflow from the panel */
+    max-width: 100%;
+  }
+}
+
+/* 4) Safety on layout wrappers */
+.container,
+.projects-grid,
+.project-card,
+.navbar,
+.home,
+section {
+  max-width: 100%;
+}
