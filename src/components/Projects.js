@@ -4,24 +4,24 @@ import AnimatedSection from "./AnimatedSection";
 const projects = [
   {
     id: 1,
-    title: "E-Commerce Store",
-    desc: "A full-stack MERN e-commerce app with cart, checkout, and payments.",
-    img: "/assets/project1.png",
-    tags: ["React", "Node", "MongoDB", "Stripe"],
+    title: "Road Accident Dashboard Analysis",
+    desc: "Built an interactive Excel dashboard to analyze hospital patient data, including wait time, admissions, and satisfaction score using Pivot Tables, Charts, and KPI cards.",
+    img: "/assets/RADA.png",
+    tags: ["Excel", "Data Analysis", "Pivot Tables", "Data Visualization"],
     links: {
-      github: "https://github.com/yourname/ecommerce",
-      live: "https://ecommerce-demo.vercel.app"
+      github: "#",
+      live: "#"
     }
   },
   {
-    id: 2,
-    title: "Portfolio Website",
-    desc: "Personal portfolio built with React and framer-motion.",
-    img: "/assets/project2.png",
-    tags: ["React", "CSS", "Framer Motion"],
+    id: 3,
+    title: "MOBILE SALES DASHBOARD",
+    desc: "Created a business insights dashboard using Power BI to visualize KPIs, revenue performance, and customer insights.",
+    img: "/assets/MSD.png",
+    tags: ["Power BI", "Data Visualization", "Business Intelligence"],
     links: {
-      github: "https://github.com/yourname/portfolio",
-      live: "https://yourname.vercel.app"
+      github: "#",
+      live: "#"
     }
   }
 ];

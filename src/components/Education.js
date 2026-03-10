@@ -1,30 +1,20 @@
-import React from 'react';
-import AnimatedSection from './AnimatedSection';
+import React from "react";
+import AnimatedSection from "./AnimatedSection";
 
 const educationData = [
   {
-    degree: 'Bachelor of Science in Computer Science',
-    university: 'University of Technology',
-    years: '2018 - 2022',
-    description: 'Graduated with honors, focusing on software engineering, algorithms, and web development.'
+    degree: "B.Tech in Computer Science Engineering (CSE)",
+    university: "Global Institute of Technology & Management, Gurugram University",
+    years: "2022 - 2026",
+    description:
+      "Currently pursuing B.Tech in Computer Science Engineering with focus on programming, data analysis, and modern web technologies."
   },
   {
-    degree: 'Web Development Bootcamp Certificate',
-    university: 'Code Academy',
-    years: '2021',
-    description: 'An intensive 6-month program covering the MERN stack and modern web development practices.'
-  },
-  {
-    degree: 'High School Diploma (Science)',
-    university: 'Central Senior Secondary School',
-    years: '2016 - 2018',
-    description: 'Completed Higher Secondary with Physics, Chemistry, and Mathematics. Built a strong foundation in analytical thinking.'
-  },
-  {
-    degree: 'UI/UX Design Specialization',
-    university: 'Coursera Online',
-    years: '2023',
-    description: 'Focused on modern UI/UX principles, design systems, and Figma prototyping for web and mobile applications.'
+    degree: "12th Standard (Science)",
+    university: "Sarvajanic Inter College Daser Bhoopatpur, Prayagraj",
+    years: "2020 - 2021",
+    description:
+      "Completed Higher Secondary Education with a strong academic background in science subjects and analytical thinking."
   }
 ];
 
@@ -37,7 +27,9 @@ export default function Education() {
           {educationData.map((edu, index) => (
             <div key={index} className="timelineItem">
               <h3>{edu.degree}</h3>
-              <span className="muted">{edu.years} • {edu.university}</span>
+              <span className="muted">
+                {edu.years} • {edu.university}
+              </span>
               <p>{edu.description}</p>
             </div>
           ))}

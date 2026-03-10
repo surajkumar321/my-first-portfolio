@@ -1,25 +1,35 @@
-import React from 'react';
+import React from "react";
 
 const About = () => {
   return (
     <section id="about">
       <h2>About Me</h2>
+
       <div className="about-content">
         <div className="about-text">
           <p>
-            Hello! I'm a dedicated and results-driven web developer with a strong foundation in front-end technologies, particularly React.js. I thrive on building intuitive, high-performance, and visually appealing user interfaces.
-          </p>
-          <p>
-            With a background in computer science and a keen eye for design, I enjoy turning complex problems into simple, beautiful, and functional code. I'm always eager to learn new technologies and improve my craft.
-          </p>
-          <p>
-            When I'm not coding, you can find me exploring new hiking trails, experimenting with photography, or enjoying a good book.
+            Hello! I'm a passionate and detail-oriented Data Analyst with a
+            strong interest in transforming raw data into meaningful insights.
+            I enjoy working with data to identify patterns, trends, and
+            solutions that support better decision-making.
           </p>
 
-          {/* --- Download CV Button --- */}
-          <a 
-            href="/assets/my imge.jpg" 
-            download 
+          <p>
+            I have hands-on experience in data cleaning, analysis, and
+            visualization using tools like Excel, SQL, and Power BI. I focus on
+            analyzing datasets and presenting insights in a clear and
+            understandable way.
+          </p>
+
+          <p>
+            I am always eager to learn new analytics tools and improve my data
+            analysis skills to solve real-world business problems using data.
+          </p>
+
+          {/* Download CV Button */}
+          <a
+            href="/assets/my imge.jpg"
+            download
             className="cv-button"
           >
             Download CV
@@ -27,17 +37,25 @@ const About = () => {
         </div>
       </div>
 
-      {/* --- Skills Section --- */}
+      {/* Skills Section */}
       <div className="skills-section">
-        <h3>Skills</h3>
-        <ul className="skills-list">
-          <li>HTML5 / CSS3 / JavaScript</li>
-          <li>React.js / Redux</li>
-          <li>Node.js / Express.js</li>
-          <li>MongoDB</li>
-          <li>Git & GitHub</li>
-          <li>Responsive Web Design</li>
-        </ul>
+        <h3>Data Analytics Skills</h3>
+
+        <div className="skills-container">
+
+          <div className="skill-category">
+            <ul className="skills-list">
+              <li>Excel (Pivot Tables, VLOOKUP, Charts)</li>
+              <li>SQL</li>
+              <li>Data Cleaning & Data Preparation</li>
+              <li>Data Analysis & Reporting</li>
+              <li>Power BI (Dashboards)</li>
+              <li>Python (Basics - Pandas / NumPy)</li>
+              <li>Data Visualization</li>
+            </ul>
+          </div>
+
+        </div>
       </div>
     </section>
   );
